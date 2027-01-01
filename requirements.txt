@@ -1,0 +1,8 @@
+future~=1.0.0
+qrcode~=7.4.2
+django-qrcode~=0.3
+matplotlib~=3.8.2
+pillow~=10.2.0
+DateTime~=5.4
+Top~=1.0.0
+Django~=4.2.6
