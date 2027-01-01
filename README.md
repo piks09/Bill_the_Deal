@@ -1,11 +1,13 @@
 Bill the Deal
 
 📖 Overview
+
 Bill the Deal is a standalone billing application developed as part of a Bachelor's degree project. Built using Python and Tkinter for a clean and responsive graphical user interface, this application is designed to simplify and automate the billing process for small businesses, retail shops, and service providers.
 
 The application encompasses all essential billing features, including automatic bill generation and dynamic UPI QR code integration, enabling faster and more convenient payment collection. With its intuitive interface and streamlined workflow, Bill the Deal reduces manual effort and minimizes billing errors, making it an ideal solution for efficient point-of-sale operations.
 
 ✨ Key Features
+
 Automatic Bill Generation: Generate professional invoices instantly with accurate calculations.
 
 Dynamic UPI QR Code Integration: Automatically generate a UPI QR code for the bill amount, allowing customers to pay via any UPI-enabled app (GPay, PhonePe, Paytm, etc.).
@@ -23,6 +25,7 @@ User-Friendly Interface: Clean and intuitive GUI built with Tkinter for seamless
 Print/Export Bills: Generate printable bills or export them for digital records.
 
 🛠️ Technology Stack
+
 Programming Language: Python 3.x
 
 GUI Framework: Tkinter
@@ -34,6 +37,7 @@ Image Processing: Pillow (PIL)
 Database (Optional): SQLite / JSON for storing bill history (if applicable)
 
 📋 Prerequisites
+
 Before running the application, ensure you have the following installed:
 
 Python 3.x
